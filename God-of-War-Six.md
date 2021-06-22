@@ -1,0 +1,1 @@
+God of War 6 is a top-down 'shoot 'em up' set in the distant future of 2078. You play as Adam Brody. Master Blaster extraordinaire as he fights off the Evil Empire.
